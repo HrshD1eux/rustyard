@@ -5,7 +5,7 @@ icon = "https://raw.githubusercontent.com/HrshD1eux/anything/main/docs/assets/ic
 category = "system"
 gui = true
 binaries = ["anything", "anything-service", "anything-cli"]
-keywords = ["file search", "mft", "usn", "disk usage", "ncdu", "duplicate finder", "dhash", "etp", "efu", "batch rename", "blake3"]
+keywords = ["file search", "mft", "usn", "disk usage", "ncdu", "duplicate finder", "dhash", "etp", "efu", "file explorer", "batch rename", "blake3"]
 alternatives_to = ["everything", "dupeguru", "ncdu"]
 
 [install.windows]
