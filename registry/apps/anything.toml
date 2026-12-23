@@ -6,7 +6,11 @@ category = "system"
 gui = true
 binaries = ["anything", "anything-service", "anything-cli"]
 keywords = ["file search", "mft", "usn", "disk usage", "ncdu", "duplicate finder", "dhash", "etp", "efu", "file explorer", "batch rename", "blake3"]
-alternatives_to = ["everything", "dupeguru", "ncdu"]
+alternatives_to = [
+  { name = "everything", relation = "partial", notes = "Covers instant file search, ETP/FTP and HTTP servers, file lists and batch rename, and adds disk usage and duplicate finding. It has fewer property columns, uses more memory on large indexes and is signed with a self-issued certificate, so SmartScreen may warn. Keep Everything if you need those columns or the lower memory use.", compared_on = "windows", checked = "2026-12-23" },
+  { name = "dupeguru", relation = "partial", notes = "Finds exact duplicates, similar images and similar file names. It has no Music mode that compares audio tags; keep dupeGuru to clean up a music library.", compared_on = "windows", checked = "2026-12-23" },
+  { name = "ncdu", relation = "partial", notes = "Has a terminal disk usage view and a graphical one. It cannot save a scan to open later or on another machine; keep ncdu if you rely on that.", compared_on = "linux", checked = "2026-12-23" },
+]
 
 [install.windows]
 type = "zip"
